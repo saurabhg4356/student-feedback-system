@@ -1,0 +1,68 @@
+/* --- WHY SECTION CSS --- */
+.why-section {
+    background: linear-gradient(135deg, #fff7e6 0%, #fff3d4 100%);
+    padding: 4rem 1rem;
+    margin: 3rem 0;
+    border-radius: 25px;
+    border: 3px solid #f4a900;
+    box-shadow: 0 10px 20px -15px #e6c85e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.why-section h2 {
+    font-size: 2.1rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+    line-height: 1.3;
+    color: #292929;
+}
+
+.why-section .highlight-blue {
+    color: #4a90e2;
+    background: linear-gradient(120deg, #a8e6cf 0%, #dcedc8 100%);
+    padding: 0 10px;
+    border-radius: 8px;
+}
+
+.why-section .highlight-orange {
+    color: #f4a900;
+    background: linear-gradient(120deg, #ffeaa7 0%, #fab1a0 100%);
+    padding: 0 10px;
+    border-radius: 8px;
+}
+
+.why-questions {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.question-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1.3rem;
+    font-size: 1.2rem;
+    color: #222;
+}
+
+.question-number {
+    color: #4a90e2;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-right: 1rem;
+    min-width: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Responsive for Why Section */
+@media (max-width: 768px) {
+    .why-section h2 {
+        font-size: 1.7rem;
+    }
+    .question-item {
+        font-size: 1.1rem;
+    }
+    .question-number {
+        font-size: 1.2rem;
+    }
+}
